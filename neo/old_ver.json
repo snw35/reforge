@@ -8,10 +8,10 @@
       "version": "13.5.0-base-ubuntu26.04"
     },
     "REFORGE": {
-      "version": "2.33",
-      "gitref": "refs/tags/2.33",
-      "revision": "5998fb39ea347dfe3a72a8ec88a971e909ed8738",
-      "url": "https://github.com/Haoming02/sd-webui-forge-classic/releases/tag/2.33"
+      "version": "2.33.1",
+      "gitref": "refs/tags/2.33.1",
+      "revision": "69db0b8f9409f5a62e85d7e324d38e6cfcb87c74",
+      "url": "https://github.com/Haoming02/sd-webui-forge-classic/releases/tag/2.33.1"
     },
     "SAGE": {
       "version": "2.2.0",
@@ -20,10 +20,10 @@
       "url": "https://github.com/snw35/sageattention-wheel/releases/tag/2.2.0"
     },
     "UV": {
-      "version": "0.13.10",
-      "gitref": "refs/tags/0.13.10",
-      "revision": "e3e7c1eacb980339352a5ad69affcd3b6c206c92",
-      "url": "https://github.com/astral-sh/uv/releases/tag/0.13.10"
+      "version": "0.13.13",
+      "gitref": "refs/tags/0.13.13",
+      "revision": "f213d1e48907decaf429002021f5f8a0c282c074",
+      "url": "https://github.com/astral-sh/uv/releases/tag/0.13.13"
     }
   }
 }
